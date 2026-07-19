@@ -1,0 +1,13 @@
+"Each trace must start with 'Loan Application Submission'.",
+"If 'Approve Loan ' occurs, 'Reject Loan' must never occur somewhere. If 'Reject Loan' occurs, 'Approve Loan ' must never occur somewhere.",
+"If 'Loan Disbursement' occurs, it must eventually be preceded by 'Notify Customer'.",
+"If 'Credit Score Check' occurs, it must eventually be followed by 'Risk Analysis'.",
+"If 'Loan Application Submission' occurs, it must immediately be followed by 'Customer Document Verification'.",
+"Each trace must end with 'Notify Customer'.",
+"If 'Approve Loan ' occurs, it must eventually be followed by 'Loan Disbursement'.",
+"If 'Approve Loan ' occurs, it must immediately be preceded by  'Risk Analysis'.",
+"If 'Reject Loan' occurs, it must immediately be preceded by  'Risk Analysis'.",
+"If 'Credit Score Check' occurs, 'Notify Customer' must also occur somewhere.",
+"If 'Customer Document Verification' occurs, 'Risk Analysis' must also occur somewhere. If 'Risk Analysis' occurs, 'Customer Document Verification' must also occur somewhere.",
+"Each trace must contain 'Credit Score Check' at least once .",
+"Each trace must contain 'Loan Disbursement' at most once ."

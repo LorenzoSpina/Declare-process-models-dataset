@@ -1,0 +1,15 @@
+"Each trace must start with 'Vehicle Intake'.",
+"Each trace must end with 'Customer Payment'.",
+"If 'Estimating Cost' occurs, it must eventually be preceded by 'Customer Approval'.",
+"If 'Vehicle Intake' occurs, it must immediately be followed by 'Vehicle Problem Diagnosis'.",
+"If 'Estimating Cost' occurs, it must immediately be preceded by 'Vehicle Problem Diagnosis' .",
+"If 'Vehicle Delivery' occurs, it must eventually be followed by 'Customer Payment'.",
+"If 'Vehicle Delivery occurs, it must eventually be preceded by  'Testing Vehicle Reparation'.",
+"If 'Customer Approval' occurs, it must eventually be followed by 'Ordering Spare Parts'.",
+"If 'Customer Approval' occurs, it must eventually be followed by 'Vehicle Reparation'."
+"If 'Estimating Cost' occurs, it must eventually be preceded by 'Testing Vehicle Reparation'.",
+"If 'Estimating Cost' occurs, 'Vehicle Reparation' must also occur somewhere. If 'Vehicle Reparation' occurs, 'Estimating Cost' must also occur somewhere.",
+"Each trace must contain 'Vehicle Delivery' at most once .",
+"Each trace must contain 'Testing Vehicle Reparation' at least once .",
+"If 'Vehicle Intake' occurs, 'Customer Approval' must also occur somewhere.",
+"If 'Vehicle Reparation' occurs, 'Vehicle Scraping' must never occur somewhere. If 'Vehicle Scraping' occurs, 'Vehicle Reparation' must never occur somewhere."

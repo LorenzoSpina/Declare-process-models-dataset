@@ -1,0 +1,12 @@
+"If 'Patient Hospitalization' occurs, 'Patient Registration' must also occur somewhere. If 'Patient Registration' occurs, 'Patient Hospitalization' must also occur somewhere.",
+"If 'Initial Diagnosis' occurs, it must eventually be followed by 'Diagnostic tests'.",
+"If 'Patient Treatment' occurs, 'Patient Discharge' must also occur somewhere.",
+"If  'Final Diagnosis' occurs, it must eventually be preceded by  'Diagnostic tests'.",  
+"If 'Monitoring the Patient' occurs, 'Patient Treatment' must also occur somewhere. If 'Patient Treatment' occurs, 'Monitoring the Patient' must also occur somewhere.",
+"Each trace must start with 'Patient Hospitalization'.",
+"Each trace must end with 'Patient Discharge'.",
+"Each trace must contain 'Diagnostic tests' at least once .",
+"If 'Patient Treatment'. occurs, it must immediately be preceded by 'Final Diagnosis'.",
+"If 'Diagnostic tests' occurs, it must immediately be followed by 'Informing Doctor'.",
+"Each trace must contain 'Patient Registration' at most once .",
+"If 'Accept Home Food' occurs, 'Patient Hospitalization' must never occur somewhere. If 'Patient Hospitalization' occurs, 'Accept Home Food' must never occur somewhere."

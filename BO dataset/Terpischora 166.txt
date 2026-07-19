@@ -1,0 +1,11 @@
+"Each trace must start with 'Collect Water Sample'.",
+"If 'Collect Water Sample' occurs, it must eventually be followed by 'Analyze Water Sample'.",
+"If 'Assess Air Quality' occurs, 'Report Environmental Findings' must also occur somewhere.",
+"If 'Monitor Soil Erosion' occurs, it must immediately be followed by 'Update Environmental Database'.",
+"If 'Approve Remediation Budget' occurs, it must eventually be preceded by 'Implement Remediation Plan'.",
+"If 'Conduct Site Inspection' occurs, 'Report Environmental Findings' must never occur somewhere. If 'Report Environmental Findings' occurs, 'Conduct Site Inspection' must never occur somewhere.",
+"Each trace must end with 'Update Environmental Database'.",
+"Each trace must contain 'Analyze Water Sample' at most once .",
+"If 'Asses Air Quality' occurs, 'Analyze Water Sample' must also occur somewhere. If 'Analyze Water Sample' occurs, 'Asses Air Quality' must also occur somewhere.",
+"If 'Review Environmental Report'occurs, it must immediately be preceded by 'Report Environmental Findings'.",
+"Each trace must contain 'Review Environmental Report' at least once ."
