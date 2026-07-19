@@ -1,0 +1,11 @@
+"Each process must start with Collect Water Sample, initiating the environmental monitoring cycle.",
+"Collect Water Sample must eventually be followed by Analyze Water Sample, ensuring data collection leads to evaluation.",
+"Assess Air Quality requires Report Environmental Findings, ensuring relevant measurements are converted into actionable insights.",
+"Monitor Soil Erosion must be immediately followed by Update Environmental Database, ensuring environmental records remain current.",
+"Approve Remediation Budget must be preceded by Implement Remediation Plan, ensuring financial resources are allocated according to defined actions.",
+"Conduct Site Inspection and Report Environmental Findings are mutually exclusive, ensuring a consistent environmental assessment approach.",
+"Each process must end with Update Environmental Database, supporting accurate reporting and information governance.",
+"Each process can contain Analyze Water Sample at most once, avoiding redundant analysis activities and unnecessary costs.",
+"Assess Air Quality and Analyze Water Sample must always occur together, ensuring complete environmental evaluation coverage.",
+"Review Environmental Report must be immediately preceded by Report Environmental Findings, ensuring reviews are based on documented results.",
+"Each process must include Review Environmental Report at least once, enabling oversight and compliance monitoring."

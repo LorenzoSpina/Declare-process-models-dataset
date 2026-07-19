@@ -1,0 +1,13 @@
+"Each process must start with Loan Application Submission, establishing the beginning of the financing request lifecycle.",
+"Approve Loan and Reject Loan are mutually exclusive, ensuring a single final credit decision and controlled risk management process.",
+"Loan Disbursement must be preceded by Notify Customer, ensuring customers are informed before funds are released.",
+"Credit Score Check must eventually be followed by Risk Analysis, ensuring lending decisions are supported by credit evaluation.",
+"Loan Application Submission must be immediately followed by Customer Document Verification, ensuring applicant information is validated at the start of the process.",
+"Each process must end with Notify Customer, ensuring communication and service closure.",
+"Approve Loan must eventually be followed by Loan Disbursement, ensuring approved financing requests are converted into financial transactions.",
+"Approve Loan must be immediately preceded by Risk Analysis, ensuring approval decisions are based on prior risk evaluation.",
+"Reject Loan must be immediately preceded by Risk Analysis, ensuring rejection decisions are supported by proper assessment.",
+"Credit Score Check requires Notify Customer, ensuring customers receive updates during the lending process.",
+"Customer Document Verification and Risk Analysis must always occur together, ensuring risk evaluations are based on validated customer information.",
+"Each process must include Credit Score Check at least once, ensuring creditworthiness is assessed before decision-making.",
+"Loan Disbursement may occur at most once, ensuring controlled allocation of financial resources.”

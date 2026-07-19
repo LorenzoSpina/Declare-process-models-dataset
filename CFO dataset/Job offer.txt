@@ -1,0 +1,13 @@
+"Candidate Skill Assessment and Candidate Technical Interview must always occur together, ensuring recruitment decisions are supported by complete candidate evaluation.",
+"Each process must start with Offering Job Opportunity, establishing the beginning of the recruitment and talent acquisition cycle.",
+"Collecting CVs must eventually be followed by Candidates CVs Screening, ensuring applications are reviewed before further selection activities.",
+"HR Interview must be immediately followed by Candidate Skill Assessment, ensuring candidate evaluation follows the initial HR review.",
+"HR Interview must be immediately followed by Candidate Technical Interview, ensuring technical capabilities are assessed after HR evaluation.",
+"Each process must end with Candidate Hiring, ensuring successful recruitment outcomes and workforce planning completion.",
+"Offering Job Opportunity must be preceded by Collecting CVs, ensuring hiring activities are supported by an available candidate pool.",
+"Company Job Proposal requires Candidate Hiring, ensuring business proposals lead to finalized workforce decisions.",
+"Candidates CVs Screening must eventually be followed by HR Interview, ensuring selected candidates proceed through the evaluation process.",
+"Candidate Technical Interview may occur at most once, ensuring efficient allocation of recruitment resources.",
+"Each process must include HR Interview at least once, ensuring candidates undergo formal evaluation.",
+"Candidate Hiring and Reject Candidate are mutually exclusive, ensuring a single final recruitment outcome.",
+"Notify Candidate must be immediately preceded by Reject Candidate, ensuring communication follows the final selection decision."

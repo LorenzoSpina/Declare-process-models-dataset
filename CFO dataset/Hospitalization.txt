@@ -1,0 +1,12 @@
+"Patient Hospitalization and Patient Registration must always occur together, ensuring patient intake processes are properly recorded and managed.",
+"Initial Diagnosis must eventually be followed by Diagnostic Tests, ensuring clinical assessments lead to appropriate evaluation activities.",
+"Patient Treatment requires Patient Discharge, ensuring healthcare services reach a formal completion and closure.",
+"Final Diagnosis must be preceded by Diagnostic Tests, ensuring treatment decisions are supported by validated medical information.",
+"Monitoring the Patient and Patient Treatment must always occur together, ensuring continuous care management and resource utilization tracking.",
+"Each process must start with Patient Hospitalization, establishing the beginning of the healthcare service lifecycle.",
+"Each process must end with Patient Discharge, ensuring proper service completion and operational closure.",
+"Each process must include Diagnostic Tests at least once, ensuring clinical evaluation is completed.",
+"Patient Treatment must be immediately preceded by Final Diagnosis, ensuring treatment allocation follows a confirmed assessment.",
+"Diagnostic Tests must be immediately followed by Informing Doctor, ensuring medical decisions are supported by timely communication.",
+"Patient Registration may occur at most once, ensuring accurate patient records and avoiding duplicate administrative activities.",
+"Accept Home Food and Patient Hospitalization are mutually exclusive, ensuring separate care pathways and avoiding conflicting service models."
